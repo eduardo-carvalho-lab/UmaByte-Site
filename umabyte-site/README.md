@@ -33,7 +33,7 @@ docs/        → prévias usadas neste README
 Instagram: [@umabyte_](https://www.instagram.com/umabyte_/)
 
 ## Observação sobre as imagens
-As artes e o logo são usados para divulgar a UmaByte. Não reutilize sem autorização.
+As artes e o logo são usados para teste. A dona é a Cygames!
 
 ## Licença
 O **código** (HTML e CSS) está sob a licença [MIT](LICENSE).
