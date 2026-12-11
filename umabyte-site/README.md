@@ -38,3 +38,5 @@ As artes e o logo são usados para divulgar a UmaByte. Não reutilize sem autori
 ## Licença
 O **código** (HTML e CSS) está sob a licença [MIT](LICENSE).
 As imagens da pasta `img/` e `docs/` (logo e artes) **não** estão incluídas nessa licença, e todos os direitos sobre elas são reservados.
+
+⚠️ Projeto de estudo, sem fins comerciais. Este repositório foi feito para praticar HTML e CSS e não está ligado a nenhum serviço ou negócio. As imagens são fan-art de Uma Musume Pretty Derby, que pertence à © Cygames, Inc. Este projeto não é oficial e não tem afiliação nem aprovação da Cygames. Não reutilize as imagens. O código está sob a licença MIT, e as imagens não estão incluídas nela.
