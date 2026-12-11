@@ -38,3 +38,4 @@ As artes e o logo são usados para divulgar a UmaByte. Não reutilize sem autori
 ## Licença
 O **código** (HTML e CSS) está sob a licença [MIT](LICENSE).
 As imagens da pasta `img/` e `docs/` (logo e artes) **não** estão incluídas nessa licença, e todos os direitos sobre elas são reservados.
+Site feito para uso próprio!
